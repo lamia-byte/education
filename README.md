@@ -26,13 +26,6 @@ Explore the deployed website:
 
 https://lamia-byte.github.io/education/
 
-## Screenshots
-
-<!-- Add screenshots of your website here -->
-
-| Homepage | Course Details |
-|---|---|
-| Homepage screenshot | Course details screenshot |
 
 ## Features
 
@@ -101,11 +94,7 @@ GitHub: https://github.com/lamia-byte
 
 Portfolio: https://lamia-byte.github.io/portfolio/
 
-## Support
 
-If you find this project interesting, feel free to explore the source code, share your feedback or give the repository a star.
-
-Your support is appreciated.
 
 ---
 
